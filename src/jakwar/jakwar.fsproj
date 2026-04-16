@@ -1,0 +1,36 @@
+<Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <PlatformTarget>x64</PlatformTarget>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <AssemblyName>jakwar</AssemblyName>
+    <RootNamespace>Jakwar</RootNamespace>
+    <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="Domain.fs" />
+    <Compile Include="Json.fs" />
+    <Compile Include="Logging.fs" />
+    <Compile Include="StateStore.fs" />
+    <Compile Include="Execution.fs" />
+    <Compile Include="PowerShell.fs" />
+    <Compile Include="Config.fs" />
+    <Compile Include="OsDetection.fs" />
+    <Compile Include="RebootDetection.fs" />
+    <Compile Include="FeatureManager.fs" />
+    <Compile Include="ServiceManager.fs" />
+    <Compile Include="Hardware.fs" />
+    <Compile Include="DriverManagement.fs" />
+    <Compile Include="Elevation.fs" />
+    <Compile Include="Workflow.fs" />
+    <Compile Include="MainForm.fs" />
+    <Compile Include="Program.fs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="appsettings.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>
